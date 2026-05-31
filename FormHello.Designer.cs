@@ -28,18 +28,32 @@
         /// </summary>
         private void InitializeComponent()
         {
+            ClickMe = new Button();
             SuspendLayout();
+            // 
+            // ClickMe
+            // 
+            ClickMe.Location = new Point(315, 82);
+            ClickMe.Name = "ClickMe";
+            ClickMe.Size = new Size(174, 102);
+            ClickMe.TabIndex = 0;
+            ClickMe.Text = "Click Me";
+            ClickMe.UseVisualStyleBackColor = true;
+            ClickMe.Click += this.ClickMe_Click;
             // 
             // FormHello
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(ClickMe);
             Name = "FormHello";
             Text = "Test";
             ResumeLayout(false);
         }
 
         #endregion
+
+        private Button ClickMe;
     }
 }
